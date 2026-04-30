@@ -1,0 +1,14 @@
+//VS Code mein terminal kholo aur run karo://
+mkdir "D:\IoT_Master"
+cd "D:\IoT_Master"
+
+//Terminal mein run karo:
+powershellpip install pyserial openpyxl qrcode pillow firebase-admin
+
+Yeh sab libraries install hongi jo master.py mein use hongi:
+
+pyserial — ESP32 se serial data read karna
+openpyxl — Excel file banana
+qrcode — QR code generate karna
+pillow — QR image save karna
+firebase-admin — Firebase mein data upload karna
